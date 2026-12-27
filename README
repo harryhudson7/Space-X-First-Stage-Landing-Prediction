@@ -1,0 +1,51 @@
+SpaceX Falcon 9 First Stage Landing Prediction
+
+Project Overview:
+
+This project investigates the factors influencing the successful landing of SpaceX Falcon 9 first-stage boosters, with the aim of predicting the likelihood of a successful landing.
+
+Using real-world launch data, I applied data collection, exploratory data analysis, data visualisation and machine learning techniques to identify patterns in launch outcomes and develop predictive models.
+
+The project was completed as part of the IBM Data Science Professional Certificate, demonstrating an end-to-end data science workflow.
+
+Objectives:
+
+- Collect and prepare SpaceX Falcon 9 launch data from publicly available sources.
+- Explore relationships between launch characteristics and landing outcomes.
+- Identify patterns and trends through exploratory data analysis and visualisation.
+- Investigate geographical and operational factors associated with launch success.
+- Develop and evaluate machine learning models to predict first-stage landing outcomes.
+
+Tools & Technologies:
+
+- Python: Data collection, manipulation and analysis.
+- Pandas & NumPy: Data cleaning and preprocessing.
+- Matplotlib & Seaborn: Exploratory data analysis and visualisation.
+- SQL: Querying and analysing structured launch data.
+- Folium: Geographical data visualisation.
+- Plotly Dash: Interactive data visualisation.
+- Scikit-learn: Machine learning, model training and evaluation.
+- Jupyter Notebooks: Development and documentation.
+
+Project Workflow:
+
+- Data Collection: Retrieved SpaceX launch information using APIs and web scraping.
+- Data Wrangling: Cleaned, transformed and prepared datasets for analysis.
+- Exploratory Data Analysis: Investigated launch outcomes and relationships between relevant variables.
+- Data Visualisation: Created visualisations and interactive dashboards to communicate findings.
+- Predictive Analysis: Developed machine learning classification models to predict landing success.
+- Model Evaluation: Compared model performance to assess predictive effectiveness.
+
+Key Skills Demonstrated:
+
+- Data collection and web scraping
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Statistical analysis and SQL
+- Data visualisation and dashboard development
+- Machine learning and predictive modelling
+- Model evaluation and interpretation
+
+
+
+This project demonstrates the application of data science techniques to a real-world aerospace problem, combining data engineering, statistical exploration and predictive modelling to investigate launch performance.
